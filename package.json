@@ -48,7 +48,7 @@
 		"vitest-browser-svelte": "3.1.0"
 	},
 	"dependencies": {
-		"@prismicio/client": "7.23.1",
-		"@prismicio/svelte": "3.2.0"
+		"@prismicio/client": "7.24.0",
+		"@prismicio/svelte": "3.3.0"
 	}
 }
